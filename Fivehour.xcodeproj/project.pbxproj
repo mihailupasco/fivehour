@@ -1,0 +1,396 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		071B4E0E011A1E73E1D24C23 /* AutoSwitch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 377BE1734EB14A0B6EFBFC73 /* AutoSwitch.swift */; };
+		09D937E0F24F66D59AD39F28 /* AccountDialog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A7A24A7CF0BC2F50343DAFC /* AccountDialog.swift */; };
+		0E92D050F091C9B18AE18D3A /* Demo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2458ABC14BCB6FB528EAD75B /* Demo.swift */; };
+		2292E2E7DFDA33E9A079A3F6 /* SignIn.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91A6CD0AD98208795EA9A472 /* SignIn.swift */; };
+		235204DF77388B03BE0E9FE9 /* AccountStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B75EA25FF6D2F003D8E01AFD /* AccountStore.swift */; };
+		305F744349C48E3E839A4BED /* Keychain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16BA6BC54B7EE98B7ECE04D8 /* Keychain.swift */; };
+		3D79762413F5ECBB01812164 /* LiveLogin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C0DF5AAB057C4E682A38EF6 /* LiveLogin.swift */; };
+		41E804299F80F191448DC270 /* FivehourApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E05B8B2ED53E307A0727A561 /* FivehourApp.swift */; };
+		42D4FE6DDA05092672E106D0 /* ClaudeLocks.swift in Sources */ = {isa = PBXBuildFile; fileRef = A50D4A79982057A1EBB395AB /* ClaudeLocks.swift */; };
+		4FFD9E2282EF3C81B09F8667 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECD101C00F013B2513FA8924 /* SettingsView.swift */; };
+		6001F823813422C420A6EDC6 /* AccountService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE27966A97B1124EE1DF6993 /* AccountService.swift */; };
+		6B51A64732FFAAED34F5C724 /* UsageModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34BB78A0F0E1BC3BFF6B9188 /* UsageModel.swift */; };
+		83969B2497E275DF261F8ED1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 269BAFF5D952807F36A4EAE3 /* Assets.xcassets */; };
+		96743EAB437FE3612017ADA3 /* Preferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98845DD4783A0B5A2ABE0ACC /* Preferences.swift */; };
+		A36F1513A8378DEC1ABABD19 /* Accounts.swift in Sources */ = {isa = PBXBuildFile; fileRef = C87765655846BFC7CE61C2A5 /* Accounts.swift */; };
+		B6B638408CCD3F70AC0246E1 /* DropdownView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DACB1D65FB31F429C69301AC /* DropdownView.swift */; };
+		BE2946050C62BAF4B0D3756A /* Login.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B2FDB13F4BB6EDD35ECDCD9 /* Login.swift */; };
+		C3BA8B84E11F3B7DC0478CDA /* Usage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CC560F8FE7B04972FB00722 /* Usage.swift */; };
+		CDAD4A52D5933598BE148B2A /* PollPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C7C60F7A749317E98C98941 /* PollPolicy.swift */; };
+		DD6BC39231F787A2366A9D95 /* OAuthClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43BCA96C14EF837D154C1E3E /* OAuthClient.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		16BA6BC54B7EE98B7ECE04D8 /* Keychain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Keychain.swift; sourceTree = "<group>"; };
+		1B2FDB13F4BB6EDD35ECDCD9 /* Login.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Login.swift; sourceTree = "<group>"; };
+		2458ABC14BCB6FB528EAD75B /* Demo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Demo.swift; sourceTree = "<group>"; };
+		269BAFF5D952807F36A4EAE3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		34BB78A0F0E1BC3BFF6B9188 /* UsageModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageModel.swift; sourceTree = "<group>"; };
+		377BE1734EB14A0B6EFBFC73 /* AutoSwitch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AutoSwitch.swift; sourceTree = "<group>"; };
+		39E67F3B2211E69EBE4B9F1F /* Fivehour.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Fivehour.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3A7A24A7CF0BC2F50343DAFC /* AccountDialog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountDialog.swift; sourceTree = "<group>"; };
+		3CC560F8FE7B04972FB00722 /* Usage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Usage.swift; sourceTree = "<group>"; };
+		43BCA96C14EF837D154C1E3E /* OAuthClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OAuthClient.swift; sourceTree = "<group>"; };
+		5C7C60F7A749317E98C98941 /* PollPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PollPolicy.swift; sourceTree = "<group>"; };
+		6C0DF5AAB057C4E682A38EF6 /* LiveLogin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveLogin.swift; sourceTree = "<group>"; };
+		91A6CD0AD98208795EA9A472 /* SignIn.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignIn.swift; sourceTree = "<group>"; };
+		98845DD4783A0B5A2ABE0ACC /* Preferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Preferences.swift; sourceTree = "<group>"; };
+		A50D4A79982057A1EBB395AB /* ClaudeLocks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaudeLocks.swift; sourceTree = "<group>"; };
+		B75EA25FF6D2F003D8E01AFD /* AccountStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountStore.swift; sourceTree = "<group>"; };
+		BE27966A97B1124EE1DF6993 /* AccountService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountService.swift; sourceTree = "<group>"; };
+		C87765655846BFC7CE61C2A5 /* Accounts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Accounts.swift; sourceTree = "<group>"; };
+		DACB1D65FB31F429C69301AC /* DropdownView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DropdownView.swift; sourceTree = "<group>"; };
+		E05B8B2ED53E307A0727A561 /* FivehourApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FivehourApp.swift; sourceTree = "<group>"; };
+		ECD101C00F013B2513FA8924 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		2A63EFF56600863EFCCC21C4 /* Fivehour */ = {
+			isa = PBXGroup;
+			children = (
+				C87765655846BFC7CE61C2A5 /* Accounts.swift */,
+				269BAFF5D952807F36A4EAE3 /* Assets.xcassets */,
+				2458ABC14BCB6FB528EAD75B /* Demo.swift */,
+				DACB1D65FB31F429C69301AC /* DropdownView.swift */,
+				E05B8B2ED53E307A0727A561 /* FivehourApp.swift */,
+				98845DD4783A0B5A2ABE0ACC /* Preferences.swift */,
+				ECD101C00F013B2513FA8924 /* SettingsView.swift */,
+				34BB78A0F0E1BC3BFF6B9188 /* UsageModel.swift */,
+				907FC045CE02EA872D43C47B /* Core */,
+			);
+			path = Fivehour;
+			sourceTree = "<group>";
+		};
+		58AC9FD940078E077CA1130C = {
+			isa = PBXGroup;
+			children = (
+				2A63EFF56600863EFCCC21C4 /* Fivehour */,
+				C00D62AA5C6E1089FBDF0A43 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		907FC045CE02EA872D43C47B /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				3A7A24A7CF0BC2F50343DAFC /* AccountDialog.swift */,
+				BE27966A97B1124EE1DF6993 /* AccountService.swift */,
+				B75EA25FF6D2F003D8E01AFD /* AccountStore.swift */,
+				377BE1734EB14A0B6EFBFC73 /* AutoSwitch.swift */,
+				A50D4A79982057A1EBB395AB /* ClaudeLocks.swift */,
+				16BA6BC54B7EE98B7ECE04D8 /* Keychain.swift */,
+				6C0DF5AAB057C4E682A38EF6 /* LiveLogin.swift */,
+				1B2FDB13F4BB6EDD35ECDCD9 /* Login.swift */,
+				43BCA96C14EF837D154C1E3E /* OAuthClient.swift */,
+				5C7C60F7A749317E98C98941 /* PollPolicy.swift */,
+				91A6CD0AD98208795EA9A472 /* SignIn.swift */,
+				3CC560F8FE7B04972FB00722 /* Usage.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		C00D62AA5C6E1089FBDF0A43 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				39E67F3B2211E69EBE4B9F1F /* Fivehour.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2684036505387E849729DC75 /* Fivehour */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8DEFAA58700D09A1F7BD83AF /* Build configuration list for PBXNativeTarget "Fivehour" */;
+			buildPhases = (
+				2FAA6AA3EB53220465633A9C /* Sources */,
+				C01882EB8CD2909391921131 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Fivehour;
+			packageProductDependencies = (
+			);
+			productName = Fivehour;
+			productReference = 39E67F3B2211E69EBE4B9F1F /* Fivehour.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FE5DA5A9E5834CB0E5A3BABD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					2684036505387E849729DC75 = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 87243D6789DD49538B53AAF3 /* Build configuration list for PBXProject "Fivehour" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 58AC9FD940078E077CA1130C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C00D62AA5C6E1089FBDF0A43 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2684036505387E849729DC75 /* Fivehour */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C01882EB8CD2909391921131 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				83969B2497E275DF261F8ED1 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2FAA6AA3EB53220465633A9C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				09D937E0F24F66D59AD39F28 /* AccountDialog.swift in Sources */,
+				6001F823813422C420A6EDC6 /* AccountService.swift in Sources */,
+				235204DF77388B03BE0E9FE9 /* AccountStore.swift in Sources */,
+				A36F1513A8378DEC1ABABD19 /* Accounts.swift in Sources */,
+				071B4E0E011A1E73E1D24C23 /* AutoSwitch.swift in Sources */,
+				42D4FE6DDA05092672E106D0 /* ClaudeLocks.swift in Sources */,
+				0E92D050F091C9B18AE18D3A /* Demo.swift in Sources */,
+				B6B638408CCD3F70AC0246E1 /* DropdownView.swift in Sources */,
+				41E804299F80F191448DC270 /* FivehourApp.swift in Sources */,
+				305F744349C48E3E839A4BED /* Keychain.swift in Sources */,
+				3D79762413F5ECBB01812164 /* LiveLogin.swift in Sources */,
+				BE2946050C62BAF4B0D3756A /* Login.swift in Sources */,
+				DD6BC39231F787A2366A9D95 /* OAuthClient.swift in Sources */,
+				CDAD4A52D5933598BE148B2A /* PollPolicy.swift in Sources */,
+				96743EAB437FE3612017ADA3 /* Preferences.swift in Sources */,
+				4FFD9E2282EF3C81B09F8667 /* SettingsView.swift in Sources */,
+				2292E2E7DFDA33E9A079A3F6 /* SignIn.swift in Sources */,
+				C3BA8B84E11F3B7DC0478CDA /* Usage.swift in Sources */,
+				6B51A64732FFAAED34F5C724 /* UsageModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		28030584A782ECD640E8C42A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		4DAAE38A1766882683B5E6DE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Fivehour;
+				INFOPLIST_KEY_LSUIElement = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.mihailupasco.fivehour;
+				PRODUCT_NAME = Fivehour;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		80ADBD7637337E333E7E9EE7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		850AFA2319419F9CCAD5436D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Fivehour;
+				INFOPLIST_KEY_LSUIElement = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.mihailupasco.fivehour;
+				PRODUCT_NAME = Fivehour;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		87243D6789DD49538B53AAF3 /* Build configuration list for PBXProject "Fivehour" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				80ADBD7637337E333E7E9EE7 /* Debug */,
+				28030584A782ECD640E8C42A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8DEFAA58700D09A1F7BD83AF /* Build configuration list for PBXNativeTarget "Fivehour" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				850AFA2319419F9CCAD5436D /* Debug */,
+				4DAAE38A1766882683B5E6DE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = FE5DA5A9E5834CB0E5A3BABD /* Project object */;
+}

@@ -1,0 +1,3 @@
+# Turn off Claude Code's account prompt when auto-switch is first armed
+
+Arming auto-switch sets `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` in the `env` block of `~/.claude/settings.json`. Without it, Claude Code stops an open session with "This session belongs to another account" after a switch, which would stall exactly the long task auto-switch exists for. The trade-off, accepted because all accounts belong to the same person: a conversation's history carries over to the account it continues on. Settings → General ("Open sessions continue after a switch") turns it off or back on for manual switches too.

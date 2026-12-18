@@ -1,0 +1,16 @@
+name: Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Core tests
+        run: swift test
+      - name: Build the app
+        run: xcodebuild -project Fivehour.xcodeproj -scheme Fivehour -configuration Release -derivedDataPath build CODE_SIGNING_ALLOWED=NO -quiet build
