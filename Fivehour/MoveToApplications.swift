@@ -34,16 +34,26 @@ enum MoveToApplications {
     }
 
     /// An older Fivehour already running (from Applications, before an update) would keep its
-    /// menu bar item and hold the bundle that's about to be replaced.
+    /// menu bar item and hold the bundle that's about to be replaced. SIGTERM rather than
+    /// `terminate()`: that sends an Apple Event, which macOS drops without Automation permission.
     private static func quitOtherCopies() {
         guard let id = Bundle.main.bundleIdentifier else { return }
         let others = NSRunningApplication.runningApplications(withBundleIdentifier: id)
             .filter { $0.processIdentifier != getpid() }
-        others.forEach { $0.terminate() }
-        let deadline = Date().addingTimeInterval(5)
-        while others.contains(where: { !$0.isTerminated }) && Date() < deadline {
+        others.forEach { kill($0.processIdentifier, SIGTERM) }
+        if !waitUntilGone(others, seconds: 5) {
+            others.filter { !$0.isTerminated }.forEach { $0.forceTerminate() }
+            _ = waitUntilGone(others, seconds: 2)
+        }
+    }
+
+    private static func waitUntilGone(_ apps: [NSRunningApplication], seconds: TimeInterval) -> Bool {
+        let deadline = Date().addingTimeInterval(seconds)
+        while apps.contains(where: { !$0.isTerminated }) {
+            if Date() >= deadline { return false }
             RunLoop.current.run(until: Date().addingTimeInterval(0.1))
         }
+        return true
     }
 
     private static func show(_ error: Error) {

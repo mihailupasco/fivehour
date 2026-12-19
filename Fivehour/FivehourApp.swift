@@ -23,6 +23,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private var closedAt = Date.distantPast
     private var clickMonitors: [Any] = []
     private var settingsWindow: NSWindow?
+    private var quitSignal: DispatchSourceSignal?
 
     /// Right-click: the few things that aren't in the dropdown.
     private func makeMenu() -> NSMenu {
@@ -81,6 +82,13 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             .receive(on: DispatchQueue.main)
             .sink { [weak self] _ in self?.modelChanged() }
         modelChanged()
+
+        // A newer copy being installed quits this one with SIGTERM (an Apple Event would need
+        // Automation permission): quit the normal way instead of dying on the spot.
+        signal(SIGTERM, SIG_IGN)
+        quitSignal = DispatchSource.makeSignalSource(signal: SIGTERM, queue: .main)
+        quitSignal?.setEventHandler { NSApp.terminate(nil) }
+        quitSignal?.resume()
 
         // After launch finishes, so the alert doesn't hold up the menu bar item.
         DispatchQueue.main.async { MoveToApplications.offerIfNeeded() }
