@@ -103,7 +103,7 @@ struct DropdownView: View {
 struct AccountRow: View {
     @ObservedObject var model: UsageModel
     let account: SavedAccount
-    @State private var hovering = false
+    @ViewState private var hovering = false
 
     var body: some View {
         Button {

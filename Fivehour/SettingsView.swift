@@ -19,7 +19,7 @@ struct SettingsView: View {
 
 struct AccountsTab: View {
     @ObservedObject var model: UsageModel
-    @State private var removing: SavedAccount?
+    @ViewState private var removing: SavedAccount?
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
@@ -57,7 +57,7 @@ private struct AccountSettingsRow: View {
     let index: Int
     let count: Int
     let remove: () -> Void
-    @State private var name = ""
+    @ViewState private var name = ""
 
     var body: some View {
         HStack(spacing: 8) {
@@ -94,8 +94,8 @@ private struct AccountSettingsRow: View {
 struct GeneralTab: View {
     @ObservedObject var model: UsageModel
     @ObservedObject var prefs: Preferences
-    @State private var openAtLogin = OpenAtLogin.isOn
-    @State private var loginError: String?
+    @ViewState private var openAtLogin = OpenAtLogin.isOn
+    @ViewState private var loginError: String?
 
     var body: some View {
         Form {
