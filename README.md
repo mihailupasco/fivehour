@@ -39,8 +39,28 @@ with running sessions following the switch.
 
 ## Install
 
-You need macOS 13 or later, and Claude Code installed and signed in (run `claude` once). Xcode
-is optional: without it, the script builds with the Command Line Tools (`xcode-select --install`).
+You need macOS 13 or later, and Claude Code installed and signed in (run `claude` once).
+
+### Homebrew
+
+```sh
+brew install mihailupasco/tap/fivehour
+cp -R "$(brew --prefix fivehour)/Fivehour.app" /Applications/
+open /Applications/Fivehour.app
+```
+
+Homebrew builds Fivehour on your Mac from source (it needs only the Command Line Tools), so
+macOS opens it without the "unidentified developer" warning. To update, quit Fivehour, then:
+
+```sh
+brew upgrade fivehour
+rm -rf /Applications/Fivehour.app
+cp -R "$(brew --prefix fivehour)/Fivehour.app" /Applications/
+```
+
+Turn on **Open at login** in Settings to start it with your Mac.
+
+### From source
 
 ```sh
 git clone https://github.com/mihailupasco/fivehour.git
@@ -48,9 +68,9 @@ cd fivehour
 scripts/install.sh --login
 ```
 
-`install.sh` builds a release copy, installs it to `/Applications` (or `~/Applications`) and
-opens it. `--login` adds it to Login Items; you can also turn that on later in Settings. To
-update: `git pull && scripts/install.sh`.
+`install.sh` builds a release copy (with Xcode if you have it, otherwise with the Command Line
+Tools), installs it to `/Applications` (or `~/Applications`) and opens it. `--login` adds it to
+Login Items. To update: `git pull && scripts/install.sh`.
 
 ## Using it
 
@@ -131,7 +151,7 @@ scripts/screenshots.sh          # re-renders docs/images from the real views and
 | `Fivehour/UsageModel.swift` | The scheduler, the usage API client and the local log scanner. |
 | `Fivehour/DropdownView.swift`, `SettingsView.swift` | The SwiftUI views. |
 | `Fivehour/Demo.swift` | Made-up accounts for previews and screenshots. |
-| `scripts/` | Install, screenshots and the icon generator. |
+| `scripts/` | Build, install, screenshots and the icon generator. |
 
 ## License
 
