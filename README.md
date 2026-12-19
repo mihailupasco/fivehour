@@ -41,22 +41,28 @@ with running sessions following the switch.
 
 You need macOS 13 or later, and Claude Code installed and signed in (run `claude` once).
 
+### Download
+
+Download `Fivehour-<version>.dmg` from the [latest release](https://github.com/mihailupasco/fivehour/releases/latest),
+open it and drag Fivehour to Applications. If you open it straight from the disk image instead,
+Fivehour offers to copy itself to Applications.
+
+Fivehour isn't notarized by Apple (that needs a paid developer account), so the first time you
+open it macOS says it "could not verify" it. Click **Done**, open **System Settings → Privacy &
+Security**, scroll down and click **Open Anyway** next to "Fivehour" was blocked. macOS asks
+once; after that it opens normally. If you'd rather skip that step, use Homebrew.
+
 ### Homebrew
 
 ```sh
 brew install mihailupasco/tap/fivehour
-cp -R "$(brew --prefix fivehour)/Fivehour.app" /Applications/
-open /Applications/Fivehour.app
+open "$(brew --prefix fivehour)/Fivehour.app"
 ```
 
 Homebrew builds Fivehour on your Mac from source (it needs only the Command Line Tools), so
-macOS opens it without the "unidentified developer" warning. To update, quit Fivehour, then:
-
-```sh
-brew upgrade fivehour
-rm -rf /Applications/Fivehour.app
-cp -R "$(brew --prefix fivehour)/Fivehour.app" /Applications/
-```
+macOS opens it without any warning. On first launch Fivehour offers to copy itself to
+Applications. To update, run `brew upgrade fivehour` and the same `open` command again: the new
+version replaces the old one.
 
 Turn on **Open at login** in Settings to start it with your Mac.
 
@@ -143,6 +149,7 @@ and written with `/usr/bin/security`. The account list (names and emails) is in
 open Fivehour.xcodeproj   # or: xcodegen generate, from project.yml
 swift test                      # the core: switching, renewal, scheduling, estimates
 scripts/screenshots.sh          # re-renders docs/images from the real views and demo data
+scripts/make-dmg.sh             # builds the disk image (needs Xcode)
 ```
 
 | Path | What's there |
@@ -151,7 +158,7 @@ scripts/screenshots.sh          # re-renders docs/images from the real views and
 | `Fivehour/UsageModel.swift` | The scheduler, the usage API client and the local log scanner. |
 | `Fivehour/DropdownView.swift`, `SettingsView.swift` | The SwiftUI views. |
 | `Fivehour/Demo.swift` | Made-up accounts for previews and screenshots. |
-| `scripts/` | Build, install, screenshots and the icon generator. |
+| `scripts/` | Build, install, the disk image, screenshots and the icon generator. |
 
 ## License
 

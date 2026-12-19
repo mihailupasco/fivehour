@@ -81,6 +81,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             .receive(on: DispatchQueue.main)
             .sink { [weak self] _ in self?.modelChanged() }
         modelChanged()
+
+        // After launch finishes, so the alert doesn't hold up the menu bar item.
+        DispatchQueue.main.async { MoveToApplications.offerIfNeeded() }
     }
 
     private func modelChanged() {

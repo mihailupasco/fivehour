@@ -1,0 +1,36 @@
+name: Release
+
+# Pushing a tag vX.Y.Z builds the disk image and attaches it to that release (created if missing).
+# Run it by hand to rebuild the image for an existing tag.
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Tag to build, like v1.1.0"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  dmg:
+    runs-on: macos-15
+    env:
+      TAG: ${{ inputs.tag || github.ref_name }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ env.TAG }}
+      - name: Check the version
+        run: |
+          VERSION="$(sed -n 's/^ *MARKETING_VERSION: *"\(.*\)"/\1/p' project.yml)"
+          [[ "v$VERSION" == "$TAG" ]] || { echo "project.yml says $VERSION, tag is $TAG"; exit 1; }
+      - name: Build the disk image
+        run: scripts/make-dmg.sh
+      - name: Attach it to the release
+        run: |
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Fivehour ${TAG#v}" --generate-notes
+          gh release upload "$TAG" build/Fivehour-*.dmg --clobber

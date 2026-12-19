@@ -25,7 +25,7 @@ if [[ $USE_SWIFTC == 0 ]] && ! xcodebuild -version >/dev/null 2>&1; then
 fi
 
 if [[ $USE_SWIFTC == 0 ]]; then
-    xcodebuild -project Fivehour.xcodeproj -scheme Fivehour \
+    xcodebuild -project Fivehour.xcodeproj -scheme Fivehour -destination 'generic/platform=macOS' \
         -configuration Release -derivedDataPath build -quiet build >&2
     echo "$PWD/build/Build/Products/Release/$APP_NAME.app"
     exit 0

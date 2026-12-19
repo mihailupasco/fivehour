@@ -10,6 +10,7 @@
 		071B4E0E011A1E73E1D24C23 /* AutoSwitch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 377BE1734EB14A0B6EFBFC73 /* AutoSwitch.swift */; };
 		09D937E0F24F66D59AD39F28 /* AccountDialog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A7A24A7CF0BC2F50343DAFC /* AccountDialog.swift */; };
 		0E92D050F091C9B18AE18D3A /* Demo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2458ABC14BCB6FB528EAD75B /* Demo.swift */; };
+		1D8E7D971109E8E7AF851075 /* AppLocation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10AB3E369E74B5393F3E2FE6 /* AppLocation.swift */; };
 		2292E2E7DFDA33E9A079A3F6 /* SignIn.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91A6CD0AD98208795EA9A472 /* SignIn.swift */; };
 		235204DF77388B03BE0E9FE9 /* AccountStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B75EA25FF6D2F003D8E01AFD /* AccountStore.swift */; };
 		305F744349C48E3E839A4BED /* Keychain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16BA6BC54B7EE98B7ECE04D8 /* Keychain.swift */; };
@@ -19,6 +20,7 @@
 		46F8BD5F7710326A2E4004DA /* ViewState.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1CB857AC56EFAAAA647AF25 /* ViewState.swift */; };
 		4FFD9E2282EF3C81B09F8667 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECD101C00F013B2513FA8924 /* SettingsView.swift */; };
 		6001F823813422C420A6EDC6 /* AccountService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE27966A97B1124EE1DF6993 /* AccountService.swift */; };
+		629B6CB660BC42510FAF41B0 /* MoveToApplications.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D647F0F868C72DC403CE804 /* MoveToApplications.swift */; };
 		6B51A64732FFAAED34F5C724 /* UsageModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34BB78A0F0E1BC3BFF6B9188 /* UsageModel.swift */; };
 		83969B2497E275DF261F8ED1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 269BAFF5D952807F36A4EAE3 /* Assets.xcassets */; };
 		96743EAB437FE3612017ADA3 /* Preferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98845DD4783A0B5A2ABE0ACC /* Preferences.swift */; };
@@ -31,6 +33,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		10AB3E369E74B5393F3E2FE6 /* AppLocation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLocation.swift; sourceTree = "<group>"; };
 		16BA6BC54B7EE98B7ECE04D8 /* Keychain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Keychain.swift; sourceTree = "<group>"; };
 		1B2FDB13F4BB6EDD35ECDCD9 /* Login.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Login.swift; sourceTree = "<group>"; };
 		2458ABC14BCB6FB528EAD75B /* Demo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Demo.swift; sourceTree = "<group>"; };
@@ -43,6 +46,7 @@
 		43BCA96C14EF837D154C1E3E /* OAuthClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OAuthClient.swift; sourceTree = "<group>"; };
 		5C7C60F7A749317E98C98941 /* PollPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PollPolicy.swift; sourceTree = "<group>"; };
 		6C0DF5AAB057C4E682A38EF6 /* LiveLogin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveLogin.swift; sourceTree = "<group>"; };
+		7D647F0F868C72DC403CE804 /* MoveToApplications.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoveToApplications.swift; sourceTree = "<group>"; };
 		91A6CD0AD98208795EA9A472 /* SignIn.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignIn.swift; sourceTree = "<group>"; };
 		98845DD4783A0B5A2ABE0ACC /* Preferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Preferences.swift; sourceTree = "<group>"; };
 		A50D4A79982057A1EBB395AB /* ClaudeLocks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaudeLocks.swift; sourceTree = "<group>"; };
@@ -64,6 +68,7 @@
 				2458ABC14BCB6FB528EAD75B /* Demo.swift */,
 				DACB1D65FB31F429C69301AC /* DropdownView.swift */,
 				E05B8B2ED53E307A0727A561 /* FivehourApp.swift */,
+				7D647F0F868C72DC403CE804 /* MoveToApplications.swift */,
 				98845DD4783A0B5A2ABE0ACC /* Preferences.swift */,
 				ECD101C00F013B2513FA8924 /* SettingsView.swift */,
 				34BB78A0F0E1BC3BFF6B9188 /* UsageModel.swift */,
@@ -87,6 +92,7 @@
 				3A7A24A7CF0BC2F50343DAFC /* AccountDialog.swift */,
 				BE27966A97B1124EE1DF6993 /* AccountService.swift */,
 				B75EA25FF6D2F003D8E01AFD /* AccountStore.swift */,
+				10AB3E369E74B5393F3E2FE6 /* AppLocation.swift */,
 				377BE1734EB14A0B6EFBFC73 /* AutoSwitch.swift */,
 				A50D4A79982057A1EBB395AB /* ClaudeLocks.swift */,
 				16BA6BC54B7EE98B7ECE04D8 /* Keychain.swift */,
@@ -182,6 +188,7 @@
 				6001F823813422C420A6EDC6 /* AccountService.swift in Sources */,
 				235204DF77388B03BE0E9FE9 /* AccountStore.swift in Sources */,
 				A36F1513A8378DEC1ABABD19 /* Accounts.swift in Sources */,
+				1D8E7D971109E8E7AF851075 /* AppLocation.swift in Sources */,
 				071B4E0E011A1E73E1D24C23 /* AutoSwitch.swift in Sources */,
 				42D4FE6DDA05092672E106D0 /* ClaudeLocks.swift in Sources */,
 				0E92D050F091C9B18AE18D3A /* Demo.swift in Sources */,
@@ -190,6 +197,7 @@
 				305F744349C48E3E839A4BED /* Keychain.swift in Sources */,
 				3D79762413F5ECBB01812164 /* LiveLogin.swift in Sources */,
 				BE2946050C62BAF4B0D3756A /* Login.swift in Sources */,
+				629B6CB660BC42510FAF41B0 /* MoveToApplications.swift in Sources */,
 				DD6BC39231F787A2366A9D95 /* OAuthClient.swift in Sources */,
 				CDAD4A52D5933598BE148B2A /* PollPolicy.swift in Sources */,
 				96743EAB437FE3612017ADA3 /* Preferences.swift in Sources */,
@@ -277,7 +285,7 @@
 					"@executable_path/../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 13.0;
-				MARKETING_VERSION = 1.0.1;
+				MARKETING_VERSION = 1.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = io.github.mihailupasco.fivehour;
 				PRODUCT_NAME = Fivehour;
 				SDKROOT = macosx;
@@ -365,7 +373,7 @@
 					"@executable_path/../Frameworks",
 				);
 				MACOSX_DEPLOYMENT_TARGET = 13.0;
-				MARKETING_VERSION = 1.0.1;
+				MARKETING_VERSION = 1.1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = io.github.mihailupasco.fivehour;
 				PRODUCT_NAME = Fivehour;
 				SDKROOT = macosx;
